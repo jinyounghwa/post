@@ -8,7 +8,6 @@ export const NAV = [
   { name: "About", href: "/about/" },
   { name: "News", href: "/news/" },
   { name: "Stars", href: "/stars/" },
-  { name: "Deck", href: "/deck/" },
 ];
 
 export const STRENGTHS = [
